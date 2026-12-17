@@ -1,8 +1,8 @@
 # 微信安卓版历史版本 APK 下载大全 | WeChat for Android APK Archive
 
-收录 **136 个微信 Android 历史版本**、共 177 个腾讯官方下载地址，版本跨度 2014-06-27（微信 5.3.1）至 2026-12-11（微信 8.0.81）。**每个版本都有独立页面**，点击版本号即可查看该版本的下载地址、versionCode、发布日期与安装说明。
+收录 **136 个微信 Android 历史版本**、共 178 个腾讯官方下载地址，版本跨度 2014-06-27（微信 5.3.1）至 2026-12-11（微信 8.0.81）。**每个版本都有独立页面**，点击版本号即可查看该版本的下载地址、versionCode、发布日期与安装说明。
 
-**136 archived WeChat Android versions**, 177 official Tencent download links, spanning WeChat 5.3.1 (2014-06-27) to WeChat 8.0.81 (2026-12-11). Every version has its own page with download links, versionCode, release date and install notes.
+**136 archived WeChat Android versions**, 178 official Tencent download links, spanning WeChat 5.3.1 (2014-06-27) to WeChat 8.0.81 (2026-12-11). Every version has its own page with download links, versionCode, release date and install notes.
 
 🌐 在线版 / Browse online：<https://wfxu.github.io/wechat-android-apk-versions/>
 
@@ -15,7 +15,7 @@ The newest archived build is **[WeChat 8.0.81](8.0.81/)**, released 2026-12-11.
 
 | 版本号 Version | 发布日期 Release date | 大小 Size | 最低系统 Requires | versionCode | 独立页面 Page |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| 微信 8.0.81 / WeChat 8.0.81 | 2026-12-11 | 283.0 MB | Android 7.0+ | 3240 | [微信 8.0.81 下载 / Download WeChat 8.0.81 APK](8.0.81/) |
+| 微信 8.0.81 / WeChat 8.0.81 | 2026-12-11 | 283.0 MB – 283.0 MB | Android 7.0+ | 3240 | [微信 8.0.81 下载 / Download WeChat 8.0.81 APK](8.0.81/) |
 | 微信 8.0.80 / WeChat 8.0.80 | 2026-10-28 | 272.6 MB – 273.1 MB | Android 7.0+ | 3220 | [微信 8.0.80 下载 / Download WeChat 8.0.80 APK](8.0.80/) |
 | 微信 8.0.79 / WeChat 8.0.79 | 2026-09-30 | 272.1 MB – 272.1 MB | Android 7.0+ | 3200 | [微信 8.0.79 下载 / Download WeChat 8.0.79 APK](8.0.79/) |
 | 微信 8.0.78 / WeChat 8.0.78 | 2026-09-09 | 267.3 MB – 267.6 MB | Android 7.0+ | 3180 | [微信 8.0.78 下载 / Download WeChat 8.0.78 APK](8.0.78/) |

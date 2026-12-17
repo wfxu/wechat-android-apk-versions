@@ -336,7 +336,7 @@
   "version_name": "6.5.13"
  },
  "https://dldir1.qq.com/weixin/android/weixin6514android1100.apk": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "error": "HEAD 失败或无 Content-Length",
   "last_modified": null,
   "size": null,
@@ -2116,6 +2116,18 @@
   "status": 200,
   "target_sdk": 34,
   "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005130_arm64.apk",
+  "version_code": 3240,
+  "version_name": "8.0.81"
+ },
+ "https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk": {
+  "android_release": "7.0",
+  "checked": "2026-12-17",
+  "last_modified": "Mon, 14 Dec 2026 14:21:28 GMT",
+  "min_sdk": 24,
+  "size": 296719575,
+  "status": 200,
+  "target_sdk": 34,
+  "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64_1.apk",
   "version_code": 3240,
   "version_name": "8.0.81"
  }
